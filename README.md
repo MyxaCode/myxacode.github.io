@@ -1,32 +1,32 @@
-# ServerSide — bio page
+# Bio Page
 
-Анимированная био-страница (ссылки в одном месте): видео на фоне, интро-экран с входом, музыка, живые счётчики просмотров и кликов, аватарка, фигурки по углам, фиолетовая тема.
+An animated bio page that keeps all your links in one place. It has a video background, an intro screen, music, live view and click counters, an avatar, two corner characters and a purple theme.
 
-Чистый HTML/CSS/JS — без сборки и зависимостей. Можно сделать такую же себе за пару минут.
+Plain HTML, CSS and JS. No build step and no dependencies. You can set up your own in a couple of minutes.
 
-## Как сделать свою
+## Make your own
 
-1. Нажми **Code → Download ZIP** (или форкни репозиторий) и распакуй.
-2. Замени файлы в папке `assets`:
-   - `avatar.png` — твоя аватарка (обрезается в круг, фон убирать не надо)
-   - `pet1.png`, `pet2.png` — две картинки по углам, **с прозрачным фоном** (фон можно убрать на remove.bg или в Photoroom)
-   - `background.mp4` — видео на фон
-3. Открой `index.html` в блокноте и поменяй под себя:
-   - ник — строка `<h1 class="name">ServerSide</h1>`
-   - 4 ссылки — атрибуты `href` у блоков `<a class="link" ...>` (SoundCloud, Steam, GitHub, Telegram)
-4. Счётчики настраивать не нужно — они автоматически свои для каждого домена.
+1. Click Code, then Download ZIP (or fork the repo), and unzip it.
+2. Replace the files inside the `assets` folder:
+   * `avatar.png` is your avatar. It gets cropped into a circle, so you do not need to remove the background.
+   * `pet1.png` and `pet2.png` are the two corner pictures. They need a transparent background (you can clear it on remove.bg or Photoroom).
+   * `background.mp4` is the background video.
+3. Open `index.html` in any text editor and change:
+   * the nickname in the `<h1 class="name">` line
+   * the four links in the `href` of each `<a class="link">` block (SoundCloud, Steam, GitHub, Telegram)
+4. The counters need no setup. They are automatically separate for every domain.
 
-## Как выложить онлайн (GitHub Pages, бесплатно)
+## Put it online (GitHub Pages, free)
 
-1. Создай репозиторий с именем **`ТВОЙЛОГИН.github.io`** (именно твой логин на GitHub — тогда адрес будет чистый: `https://твойлогин.github.io`).
-2. Залей `index.html`, `background.mp4` и папку `assets`.
-3. **Settings → Pages →** Branch `main`, папка `/ (root)` → **Save**.
-4. Через минуту сайт живой по адресу `https://твойлогин.github.io`.
+1. Create a repository named `YOURNAME.github.io`, using your own GitHub username, so the address stays clean: `https://yourname.github.io`.
+2. Upload `index.html`, `background.mp4` and the `assets` folder.
+3. Open Settings, then Pages, set Branch to `main` and the folder to `/ (root)`, then Save.
+4. After about a minute the site is live at `https://yourname.github.io`.
 
-## Стек
+## Stack
 
-- Счётчики — бесплатный [Abacus](https://abacus.jasoncameron.dev) (без регистрации и бэкенда).
-- Эквалайзер — Web Audio API, реагирует на звук видео.
-- Шрифты — Google Fonts (Poppins, Inter).
+* Counters use the free Abacus service (no account, no backend).
+* The equalizer uses the Web Audio API and reacts to the video sound.
+* Fonts come from Google Fonts (Poppins, Inter).
 
-Арт персонажей принадлежит их авторам.
+Character art belongs to its respective artists.
